@@ -1,1 +1,63 @@
-Welcome to the Style-guide wiki!
+# Lrssn style guide
+
+This repo is for all the different style guides I'll use going forward.
+
+## [Git](Git)
+
+A guide for how to create, structure and maintain git repos. This also covers GitHub issues and pull requests.
+
+## [JavaScript](Javascript)
+
+A style guide for JavaScript. Heavily based on the [Google styleguide](https://google.github.io/styleguide/jsguide.html).
+
+## [TypeScript](Typescript)
+
+A style guide for TypeScript. Heavily based on the [Google styleguide](https://google.github.io/styleguide/tsguide.html).
+
+## [Docker](Docker)
+
+A style guide for Docker images and development. Based on Docker's [building best practices](https://docs.docker.com/build/building/best-practices/).
+
+## [Go](Go)
+
+A style guide for the Go language. Heavily based on the [Google styleguide](https://google.github.io/styleguide/go/) and [Effective Go](https://go.dev/doc/effective_go).
+
+## [Bash](Bash)
+
+A guide for creating bash scripts for both Windows and Linux. Heavily based on the [Google styleguide](https://google.github.io/styleguide/shellguide.html).
+
+## [Markdown](Markdown)
+
+A guide for writing good markdown files. Heavily based on the [Google styleguide](https://google.github.io/styleguide/docguide/style.html).
+
+## [LaTeX](Latex)
+
+A style guide and theme for writing different types of documents and plugins in LaTeX. The theme uses the [color palette](Colors).
+
+## [C++](Cpp)
+
+A style guide for C++. Heavily based on the [Google styleguide](https://google.github.io/styleguide/cppguide.html).
+
+## [Python](Python)
+
+A style guide for Python. Heavily based on the [Google styleguide](https://google.github.io/styleguide/pyguide.html) and [PEP 8](https://peps.python.org/pep-0008/).
+
+## [Perl](Perl)
+
+A style guide for Perl. Based on [perlstyle](https://perldoc.perl.org/perlstyle) and Perl Best Practices.
+
+## [Rust](Rust)
+
+A style guide for Rust. Based on the [Rust style guide](https://doc.rust-lang.org/style-guide/) and the [Rust API guidelines](https://rust-lang.github.io/api-guidelines/).
+
+## Checks
+
+Pull requests run [markdownlint](https://github.com/DavidAnson/markdownlint-cli2) and a link check via GitHub Actions.
+To lint locally, run `npx markdownlint-cli2`.
+
+## Wiki
+
+The guides are mirrored to the [GitHub wiki](https://github.com/Lrssn-blog/Style-guide/wiki) whenever `master` changes.
+Do not edit the wiki directly, since the next sync overwrites it.
+Edit the Markdown files in this repository instead.
+The sync is done by [`scripts/sync-wiki.sh`](./scripts/sync-wiki.sh) in the `Wiki` workflow.
