@@ -2,6 +2,7 @@
 
 A style guide for writing Markdown documents such as READMEs, changelogs and the style guides in this repository.
 It is heavily based on the [Google Markdown style guide](https://google.github.io/styleguide/docguide/style.html) and the rules of [markdownlint](https://github.com/DavidAnson/markdownlint).
+This guide is a changed version of the Google guide, which is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 Deviations from the Google guide:
 
@@ -42,6 +43,7 @@ Repository level documents that tools and people look for use upper case names:
 - `CODE_OF_CONDUCT.md`
 - `LICENSE.md`
 - `AUTHORS.md`
+- `TODO.md`
 
 Other documents use lowercase names with hyphens between words, for example `docs/getting-started.md`.
 Follow the convention of the repository you are working in.
@@ -513,9 +515,9 @@ Link to files in the same repository with relative paths.
 Absolute links to GitHub point at the original repository, so they are wrong in forks, and they do not work in a local clone.
 
 ```markdown
-Good: [Javascript style guide](Javascript)
+Good: [JavaScript style guide](Javascript)
 
-Bad: [Javascript style guide](https://github.com/Lrssn-blog/Style-guide/blob/main/Javascript.md)
+Bad: [JavaScript style guide](https://github.com/Lrssn-blog/Style-guide/blob/main/Javascript.md)
 ```
 
 Link to a section in the same document by its anchor.

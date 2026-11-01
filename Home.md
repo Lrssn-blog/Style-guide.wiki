@@ -8,7 +8,7 @@ A guide for how to create, structure and maintain git repos. This also covers Gi
 
 ## [JavaScript](Javascript)
 
-A style guide for JavaScript. Heavily based on the [Google styleguide](https://google.github.io/styleguide/jsguide.html).
+A style guide for JavaScript. Based on the [Google styleguide](https://google.github.io/styleguide/jsguide.html).
 
 ## [TypeScript](Typescript)
 
@@ -68,6 +68,16 @@ Based on the [AGENTS.md](https://agents.md/) convention and the [Claude Code doc
 A guide for the Lrssn brand: name, logo, colors, typography, and voice and tone.
 It lives in its own repository and builds on the [color palette](Colors).
 
+## [Color themes](https://github.com/Lrssn-blog/Color-theme)
+
+Lrssn Shore and Lrssn Hearth, the light and dark color themes, for VS Code, Neovim, terminals, Omarchy, the website and LaTeX.
+They live in their own repository, and the [color palette](Colors) lists their main colors.
+
+## [Design system](https://github.com/Lrssn-blog/Design-system)
+
+The tokens, base styles and components that make a page look like Lrssn, in plain CSS, in Lrssn Shore and Lrssn Hearth.
+It lives in its own repository, and takes its colors from the color themes and its rules from the brand guide.
+
 ## Checks
 
 Pull requests run [markdownlint](https://github.com/DavidAnson/markdownlint-cli2) and a link check via GitHub Actions.
@@ -86,3 +96,16 @@ The guides are mirrored to the [GitHub wiki](https://github.com/Lrssn-blog/Style
 Do not edit the wiki directly, since the next sync overwrites it.
 Edit the Markdown files in this repository instead.
 The sync is done by [`scripts/sync-wiki.sh`](./scripts/sync-wiki.sh) in the `Wiki` workflow.
+
+## License
+
+Copyright (C) 2025 Lrssn-blog.
+
+The guides and the other files in this repository are licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](./LICENSE) (CC BY-SA 4.0), with these exceptions:
+
+- The code blocks in the guides and the ready to copy files in `src/`, which are the config files and `AGENTS.template.md`, are dedicated to the public domain under [CC0 1.0](./LICENSE-CC0).
+  You can copy them into a project without credit or conditions.
+- The scripts in `scripts/` are free software: you can redistribute them and modify them under the terms of the [GNU Affero General Public License](./LICENSE-CODE), either version 3 of the License or (at your option) any later version.
+- `CODE_OF_CONDUCT.md` is adapted from the Contributor Covenant and keeps its license.
+- Text and code taken from another style guide keep their original license, which the guide names at the top.
+  The code samples taken from the Google style guides are licensed under the [Apache License 2.0](./LICENSE-APACHE).
